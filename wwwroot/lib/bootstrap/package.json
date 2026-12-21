@@ -29,7 +29,7 @@
   "license": "MIT",
   "devDependencies": {
     "btoa": "~1.1.2",
-    "glob": "~6.0.1",
+    "glob": "~15.0.9",
     "grunt": "~1.6.2",
     "grunt-autoprefixer": "~3.0.3",
     "grunt-contrib-clean": "~0.6.0",
